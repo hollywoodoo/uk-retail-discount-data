@@ -1,6 +1,6 @@
 # UK Retail Discount Data 2026
 
-> Live statistics from BuySignal's tracking of 154,744+ UK deals across 28 retailers.
+> Live statistics from BuySignal's tracking of 146,460+ UK deals across 28 retailers.
 
 🌐 **Source:** [buysignal.deals](https://buysignal.deals) | [Full Report](https://buysignal.deals/uk-retail-discount-report-2026)
 
@@ -10,47 +10,47 @@
 
 | Retailer | Avg Discount | Live Deals |
 |---|---|---|
-| GAP | 52.3% | 857 |
-| SPORTS DIRECT | 50.2% | 6,791 |
-| H&M | 47.7% | 2,791 |
-| THE_FRAGRANCE_SHOP | 45.4% | 58 |
-| UNIQLO | 43.3% | 277 |
-| THE NORTH FACE | 42.7% | 1,886 |
-| ADIDAS | 42.4% | 4,221 |
-| NEW BALANCE | 40.4% | 1,460 |
-| JOHN LEWIS | 39.9% | 18,033 |
-| SCHUH | 39.8% | 2,730 |
+| GAP | 52.5% | 878 |
+| SPORTS DIRECT | 47.8% | 7,825 |
+| H&M | 47.7% | 2,804 |
+| THE_FRAGRANCE_SHOP | 45.3% | 59 |
+| THE NORTH FACE | 42.6% | 1,901 |
+| UNIQLO | 42.6% | 263 |
+| ADIDAS | 42.0% | 4,371 |
+| NEW BALANCE | 40.3% | 1,426 |
+| JOHN LEWIS | 39.9% | 17,391 |
+| SCHUH | 39.8% | 2,656 |
 | ASOS_CLOTHING | 39.8% | 41,624 |
-| FOOT LOCKER | 39.5% | 1,510 |
-| BODEN | 38.5% | 1,756 |
-| JD SPORTS | 37.1% | 8,800 |
+| FOOT LOCKER | 39.5% | 1,470 |
+| BODEN | 38.5% | 1,736 |
+| JD SPORTS | 37.0% | 8,701 |
+| VERY | 35.9% | 15,247 |
 | ASOS_FOOTWEAR | 32.2% | 3,178 |
-| VERY | 31.9% | 23,498 |
-| ESCENTUAL | 31.8% | 169 |
-| ALPINE TREK | 31.6% | 18,926 |
-| SNOW+ROCK | 30.7% | 2,018 |
-| BOX | 30.2% | 839 |
+| ESCENTUAL | 31.8% | 164 |
+| ALPINE TREK | 31.4% | 18,836 |
+| SNOW+ROCK | 30.7% | 2,022 |
+| BOX | 30.3% | 821 |
 
 ### Average Discount by Category
 
 | Category | Avg Discount | Deals Tracked |
 |---|---|---|
-| Basketball | 48.2% | 277 |
-| Football Boots | 47.5% | 1,877 |
-| Suits & Blazers | 43.6% | 1,358 |
-| Beachwear | 43.4% | 135 |
-| Swimwear | 43.3% | 3,868 |
-| Co-ords | 41.8% | 6,267 |
-| Sandals | 41.5% | 3,133 |
-| Dresses & Skirts | 41.4% | 20,043 |
+| Basketball | 48.3% | 289 |
+| Football Boots | 47.9% | 1,775 |
+| Suits & Blazers | 44.7% | 1,306 |
+| Beachwear | 43.3% | 140 |
+| Swimwear | 43.2% | 3,948 |
+| Dresses & Skirts | 42.3% | 18,546 |
+| Co-ords | 42.3% | 6,250 |
+| Sandals | 41.7% | 3,128 |
+| Jeans | 41.4% | 3,533 |
+| Shorts | 41.0% | 5,652 |
+| Kids Clothing | 40.9% | 157 |
 | Clothing | 40.7% | 23 |
-| Shorts | 40.4% | 5,841 |
-| Jeans | 39.7% | 3,778 |
-| Footwear | 39.6% | 40 |
 
 ## Total Deals Tracked
 
-**154,744 live deals** across 28 UK retailers as of December 2026
+**146,460 live deals** across 28 UK retailers as of December 2026
 
 ## Data Updates
 
