@@ -1,6 +1,6 @@
 # UK Retail Discount Data 2026
 
-> Live statistics from BuySignal's tracking of 161,899+ UK deals across 28 retailers.
+> Live statistics from BuySignal's tracking of 156,541+ UK deals across 28 retailers.
 
 🌐 **Source:** [buysignal.deals](https://buysignal.deals) | [Full Report](https://buysignal.deals/uk-retail-discount-report-2026)
 
@@ -10,47 +10,47 @@
 
 | Retailer | Avg Discount | Live Deals |
 |---|---|---|
-| GAP | 52.5% | 834 |
-| SPORTS DIRECT | 50.4% | 6,672 |
-| THE_FRAGRANCE_SHOP | 48.7% | 51 |
+| GAP | 52.4% | 829 |
+| SPORTS DIRECT | 50.2% | 6,801 |
+| THE_FRAGRANCE_SHOP | 48.5% | 51 |
 | H&M | 47.5% | 2,670 |
 | THE NORTH FACE | 42.6% | 1,885 |
-| UNIQLO | 42.1% | 299 |
+| UNIQLO | 42.1% | 300 |
 | ADIDAS | 41.7% | 4,371 |
-| NEW BALANCE | 40.3% | 1,411 |
-| FOOT LOCKER | 39.6% | 1,494 |
-| SCHUH | 39.5% | 2,477 |
-| THE_PERFUME_SHOP | 39.5% | 322 |
-| JOHN LEWIS | 39.3% | 17,832 |
-| BODEN | 38.5% | 1,725 |
-| BOOTS | 38.3% | 237 |
-| JD SPORTS | 37.2% | 8,687 |
-| VERY | 37.0% | 25,962 |
-| ASOS_CLOTHING | 36.8% | 48,835 |
-| ESCENTUAL | 32.2% | 150 |
-| ALPINE TREK | 31.4% | 18,893 |
-| SNOW+ROCK | 30.4% | 2,059 |
+| NEW BALANCE | 40.4% | 1,411 |
+| THE_PERFUME_SHOP | 39.6% | 322 |
+| FOOT LOCKER | 39.5% | 1,480 |
+| JOHN LEWIS | 39.3% | 17,952 |
+| SCHUH | 39.3% | 2,202 |
+| BODEN | 38.5% | 1,738 |
+| BOOTS | 38.0% | 227 |
+| JD SPORTS | 37.1% | 8,625 |
+| VERY | 36.8% | 25,455 |
+| ASOS_CLOTHING | 36.0% | 44,290 |
+| ALL_BEAUTY | 34.1% | 1,059 |
+| ESCENTUAL | 31.5% | 153 |
+| ALPINE TREK | 31.4% | 18,932 |
 
 ### Average Discount by Category
 
 | Category | Avg Discount | Deals Tracked |
 |---|---|---|
-| Basketball | 48.8% | 284 |
-| Football Boots | 47.7% | 1,920 |
-| Swimwear | 43.7% | 3,803 |
-| Beachwear | 43.7% | 140 |
-| Kids Clothing | 42.8% | 207 |
-| Sandals | 42.1% | 3,108 |
-| Suits & Blazers | 41.6% | 1,610 |
-| Shorts | 41.1% | 6,094 |
-| Dresses & Skirts | 40.9% | 20,172 |
-| Co-ords | 40.5% | 7,000 |
+| Basketball | 48.9% | 287 |
+| Football Boots | 47.4% | 1,937 |
+| Swimwear | 43.7% | 3,740 |
+| Beachwear | 43.5% | 135 |
+| Kids Clothing | 43.2% | 207 |
+| Sandals | 42.4% | 2,984 |
+| Eau de Toilette | 42.0% | 492 |
+| Shorts | 41.0% | 5,893 |
+| Suits & Blazers | 41.0% | 1,451 |
 | Clothing | 40.4% | 24 |
-| Footwear | 40.1% | 38 |
+| Footwear | 40.4% | 40 |
+| Dresses & Skirts | 40.2% | 18,961 |
 
 ## Total Deals Tracked
 
-**161,899 live deals** across 28 UK retailers as of December 2026
+**156,541 live deals** across 28 UK retailers as of December 2026
 
 ## Data Updates
 
